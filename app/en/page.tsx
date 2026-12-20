@@ -14,7 +14,7 @@ const navItems = [
 ];
 
 const expertise = [
-  { number: "01", title: "Backend Systems & API Design", description: "Build APIs, domain services, background jobs, authorization boundaries, and third-party integrations, primarily with Java Spring Boot alongside PHP Laravel and Node.js.", stack: "Spring Boot · Laravel · Node.js · Express" },
+  { number: "01", title: "Backend Systems & API Design", description: "Build APIs, domain services, background jobs, authorization boundaries, and third-party integrations, primarily with Java Spring Boot, with separate production projects built on PHP Laravel and Node.js.", stack: "Spring Boot · Laravel · Node.js · Express" },
   { number: "02", title: "Data Consistency & Concurrency", description: "Preserve correctness under concurrency with transactions, row locks, advisory locks, and idempotent design, and implement per-source rate limiting with Redis + Lua token buckets.", stack: "PostgreSQL · MySQL · Redis · Locking · Idempotency · Rate Limiting" },
   { number: "03", title: "Integration & Production Reliability", description: "Handle duplicate ECPay callbacks, queue retries, and at-least-once Pub/Sub delivery, and ship reliably and respond to security incidents with Docker, GitHub Actions, Jenkins, and Kubernetes.", stack: "ECPay · Queue · Pub/Sub · Docker · CI/CD · Kubernetes · AWS · GCP" },
 ];

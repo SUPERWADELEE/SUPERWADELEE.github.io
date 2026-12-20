@@ -14,7 +14,7 @@ const navItems = [
 ];
 
 const expertise = [
-  { number: "01", title: "Backend Systems & API Design", description: "以 Java Spring Boot 為主，搭配 PHP Laravel、Node.js 建構 API、domain services、background jobs、權限邊界與第三方服務整合。", stack: "Spring Boot · Laravel · Node.js · Express" },
+  { number: "01", title: "Backend Systems & API Design", description: "以 Java Spring Boot 為主力，另有 PHP Laravel、Node.js 的獨立專案實務經驗；依專案需求建構 API、domain services、background jobs、權限邊界與第三方服務整合。", stack: "Spring Boot · Laravel · Node.js · Express" },
   { number: "02", title: "Data Consistency & Concurrency", description: "以 transaction、資料列鎖定、advisory lock 與冪等設計維持併發下的資料正確性，並以 Redis＋Lua Token Bucket 實作分來源限流。", stack: "PostgreSQL · MySQL · Redis · Locking · Idempotency · Rate Limiting" },
   { number: "03", title: "Integration & Production Reliability", description: "處理 ECPay 重複 callback、Queue 失敗重試與 Pub/Sub at-least-once 投遞，並以 Docker、GitHub Actions、Jenkins 與 Kubernetes 完成可靠交付與資安事件應變。", stack: "ECPay · Queue · Pub/Sub · Docker · CI/CD · Kubernetes · AWS · GCP" },
 ];
