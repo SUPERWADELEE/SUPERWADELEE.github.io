@@ -83,7 +83,10 @@ test("server-renders Wade Lee's portfolio", async () => {
   assert.match(html, /國立成功大學/);
   assert.match(html, /國立嘉義大學/);
   assert.match(html, /水生生物科學系｜學士/);
-  assert.match(html, /Spring Boot · Laravel 12 · Express · Nitro API · REST API/);
+  assert.match(html, /生物化學暨分子生物研究所｜碩士/);
+  assert.match(html, /Codex · Claude Code · Pi Agent · Orca/);
+  assert.match(html, /複合索引順序、條件欄位套用函式/);
+  assert.match(html, /Spring Boot · Laravel 12 · Node.js · Express · Nuxt\/Nitro · REST API/);
   assert.doesNotMatch(html, /Argon2|IDOR Prevention/);
   assert.doesNotMatch(html, /Contact|Principles|Let’s work|together\./i);
   assert.doesNotMatch(html, /codex-preview|SkeletonPreview|react-loading-skeleton/i);

@@ -2,7 +2,7 @@ export function GET() {
   const body = [
     "# Wade Lee — Backend Engineer",
     "",
-    "> Wade Lee's backend engineering portfolio, focused on TypeScript, Node.js, PHP, Laravel, PostgreSQL, payment integration, webhook reliability, data consistency, concurrency control, and cloud delivery.",
+    "> Wade Lee's backend engineering portfolio, focused on Java Spring Boot, PHP Laravel, Node.js, TypeScript, PostgreSQL, Redis, payment integration, webhook reliability, data consistency, concurrency control, and cloud delivery.",
     "",
     "## Profile",
     "- [Traditional Chinese homepage](https://wadelee.dev/): Experience, expertise, projects, agentic engineering workflow, skills, and education.",

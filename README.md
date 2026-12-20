@@ -7,7 +7,7 @@ Wade Lee 的單頁求職作品集，以工作經歷、後端專業能力、五�
 - 履歷式首屏與個人照片預留區
 - Payment、Webhook、Database、Concurrency、Backend Architecture 與 Production Delivery 能力
 - 四段工作經歷
-- B2C 電商、第三方支付（Soma Pay）、醫藥 CRM／SFA（Pingting MBMS）、EMG 訊號 AI 模型專案案例（依 2026-11-12 履歷）
+- B2C 電商、第三方支付（Soma Pay）、醫藥 CRM／SFA（Pingting MBMS）、EMG 訊號 AI 模型專案案例（依 2026-12-20 104 履歷同步）
 - 工程原則、AI 工作方式、技術棧與學歷
 - Desktop、tablet、mobile 響應式版面
 - canonical、Open Graph、ProfilePage／Person structured data

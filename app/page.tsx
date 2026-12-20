@@ -56,10 +56,11 @@ const experience = [
     roleScope: "後端工程師，參與團隊線上異常輪值，並與 DBA 協作改善查詢與報表。",
     projects: "大型線上遊戲整合平台：Google Pub/Sub 注單管線、後台功能與收益報表。",
     outcomes: [
-      "於既有 Google Pub/Sub 注單管線（平時約 500 TPS、尖峰約 10 倍）串接新遊戲商，負責 publisher 端 adapter 與 subscriber 端注單寫入，以冪等設計確保 at-least-once 投遞下的帳務正確。",
+      "於既有 Google Pub/Sub 注單管線（平時約 500 TPS、尖峰約 10 倍）串接新遊戲商，負責 publisher 端 adapter（格式轉換、發布）與 subscriber 端注單寫入，以冪等設計確保 at-least-once 投遞下的帳務正確。",
       "參與線上異常輪值，透過 Elasticsearch、Kibana 定位錯誤並修復，非本團隊問題整理證據後轉交負責團隊。",
-      "分析龍虎榜等多表關聯查詢，找出索引未命中原因並調整索引與查詢寫法，查詢時間由約 3 秒降至 300ms。",
+      "分析龍虎榜等多表關聯查詢，找出索引未命中原因（如複合索引順序、條件欄位套用函式），調整索引與查詢寫法，查詢時間由約 3 秒降至 300ms。",
       "配合 DBA 將後台收益報表由 MySQL 移至 BigQuery，負責報表 API 改接與新舊數字比對，使大範圍統計不再佔用交易主庫資源。",
+      "負責既有平台後台功能開發，並撰寫 JUnit 單元與整合測試，透過 Jenkins Pipeline 部署至 Kubernetes。",
     ],
   },
 ];
@@ -89,12 +90,15 @@ const aiSteps = [
 ];
 
 const stackGroups = [
-  ["CORE", "Java · Spring Boot · PHP · Laravel · TypeScript · Node.js · PostgreSQL · MySQL"],
-  ["BACKEND", "Spring Boot · Laravel 12 · Express · Nitro API · REST API"],
-  ["DATA & RELIABILITY", "Redis · Lua · Token Bucket · Pub/Sub · BigQuery · Drizzle · Eloquent · Transaction · Locking · Queue"],
+  ["LANGUAGES", "Java · PHP · TypeScript · JavaScript · Python · Go"],
+  ["BACKEND", "Spring Boot · Laravel 12 · Node.js · Express · Nuxt/Nitro · REST API"],
+  ["FRONTEND", "Vue.js · Nuxt.js · React · Tailwind CSS · Nuxt UI"],
+  ["DATA & RELIABILITY", "PostgreSQL · MySQL · Redis · Lua · Token Bucket · Pub/Sub · BigQuery · Drizzle · Eloquent · Transaction · Locking · Queue"],
   ["PAYMENT & INTEGRATION", "ECPay · Webhook · OAuth · LINE · SMS · Twilio"],
-  ["CLOUD & DELIVERY", "Docker · Kubernetes · GitHub Actions · Jenkins · Nginx · AWS · GCP"],
+  ["CLOUD & DELIVERY", "AWS · GCP · S3 · GCS · Docker · Kubernetes · Jenkins Pipeline · GitHub Actions · Laravel Forge"],
+  ["SERVER & MONITORING", "Linux · Nginx · Apache · Systemd · Bash · Elasticsearch · Kibana"],
   ["SECURITY & QUALITY", "CSRF · CSP · JUnit · Mockito · PHPUnit · Jest · Integration Testing"],
+  ["AI & COLLABORATION", "Codex · Claude Code · Pi Agent · Orca · Git · Jira · Notion · Basecamp · Linear"],
   ["SIGNAL PROCESSING & ML", "EMG · RMS · MAV · Time/Frequency Features · MLP · Binary Classification"],
 ];
 
@@ -151,7 +155,7 @@ export default function Home() {
             </figure>
             <div className="hero-profile-copy">
               <p className="hero-profile-kicker">PROFILE / ENGINEERING</p>
-              <p className="hero-summary">具備近 5 年後端開發經驗，以 Java Spring Boot 為主，兼具 PHP Laravel、Node.js 實務經驗，具備大型既有系統迭代與從 0→1 產品開發的實戰經驗。</p>
+              <p className="hero-summary">具備近 5 年後端開發經驗，以 Java Spring Boot 為主，兼具 PHP Laravel、Node.js 實務經驗，熟悉 Docker 與 AWS／GCP 雲端部署，具備大型既有系統迭代與從 0→1 產品開發的實戰經驗；碩士研究背景出身，養成嚴謹的邏輯排錯與技術探究習慣。</p>
               <div className="hero-focus-list">
                 <div className="hero-focus"><span>0→1 Product Delivery</span><p>B2C 電商平台 · 英語影音學習平台 · 第三方支付平台 · 醫藥業務 CRM／SFA</p></div>
                 <div className="hero-focus"><span>High-traffic Platform & Team Lead</span><p>帶領 4 人小組 2 週完成通知系統限流：Redis＋Lua 分來源 Token Bucket，6 個上游來源、尖峰約 2,500 則／秒。</p></div>
@@ -226,7 +230,7 @@ export default function Home() {
               <article className="education-item">
                 <p className="education-period">2015.07 — 2017.08</p>
                 <h2>國立成功大學</h2>
-                <h3>生物化學暨分子生物學研究所｜碩士</h3>
+                <h3>生物化學暨分子生物研究所｜碩士</h3>
                 <p className="education-note">研究訓練建立了假設、驗證與拆解複雜問題的習慣，並延續到工程上的問題定位、系統設計與測試。</p>
               </article>
               <article className="education-item">

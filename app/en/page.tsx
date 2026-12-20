@@ -56,10 +56,11 @@ const experience = [
     roleScope: "Backend engineer participating in the on-call rotation and working with DBAs on query and reporting improvements.",
     projects: "A large online-gaming integration platform: Google Pub/Sub bet pipeline, admin features, and revenue reporting.",
     outcomes: [
-      "Integrated a new game provider into the existing Google Pub/Sub bet pipeline (about 500 TPS normally, around 10× at peak), owning the publisher-side adapter and subscriber-side bet writes with idempotent design to keep accounting correct under at-least-once delivery.",
+      "Integrated a new game provider into the existing Google Pub/Sub bet pipeline (about 500 TPS normally, around 10× at peak), owning the publisher-side adapter (format conversion and publishing) and subscriber-side bet writes with idempotent design to keep accounting correct under at-least-once delivery.",
       "Took part in the production on-call rotation, locating and fixing errors with Elasticsearch and Kibana and handing off evidence for issues owned by other teams.",
-      "Diagnosed index misses in multi-table leaderboard queries and rewrote indexes and queries, reducing query time from about 3 seconds to 300 ms.",
+      "Diagnosed index misses in multi-table leaderboard queries (such as composite-index column order and functions applied to filtered columns) and rewrote indexes and queries, reducing query time from about 3 seconds to 300 ms.",
       "Worked with the DBA team to move revenue reports from MySQL to BigQuery, re-pointing the report APIs and reconciling old and new numbers so large-range statistics no longer load the transactional primary database.",
+      "Developed admin features on the existing platform, wrote JUnit unit and integration tests, and deployed to Kubernetes through Jenkins Pipeline.",
     ],
   },
 ];
@@ -89,12 +90,15 @@ const aiSteps = [
 ];
 
 const stackGroups = [
-  ["CORE", "Java · Spring Boot · PHP · Laravel · TypeScript · Node.js · PostgreSQL · MySQL"],
-  ["BACKEND", "Spring Boot · Laravel 12 · Express · Nitro API · REST API"],
-  ["DATA & RELIABILITY", "Redis · Lua · Token Bucket · Pub/Sub · BigQuery · Drizzle · Eloquent · Transaction · Locking · Queue"],
+  ["LANGUAGES", "Java · PHP · TypeScript · JavaScript · Python · Go"],
+  ["BACKEND", "Spring Boot · Laravel 12 · Node.js · Express · Nuxt/Nitro · REST API"],
+  ["FRONTEND", "Vue.js · Nuxt.js · React · Tailwind CSS · Nuxt UI"],
+  ["DATA & RELIABILITY", "PostgreSQL · MySQL · Redis · Lua · Token Bucket · Pub/Sub · BigQuery · Drizzle · Eloquent · Transaction · Locking · Queue"],
   ["PAYMENT & INTEGRATION", "ECPay · Webhook · OAuth · LINE · SMS · Twilio"],
-  ["CLOUD & DELIVERY", "Docker · Kubernetes · GitHub Actions · Jenkins · Nginx · AWS · GCP"],
+  ["CLOUD & DELIVERY", "AWS · GCP · S3 · GCS · Docker · Kubernetes · Jenkins Pipeline · GitHub Actions · Laravel Forge"],
+  ["SERVER & MONITORING", "Linux · Nginx · Apache · Systemd · Bash · Elasticsearch · Kibana"],
   ["SECURITY & QUALITY", "CSRF · CSP · JUnit · Mockito · PHPUnit · Jest · Integration Testing"],
+  ["AI & COLLABORATION", "Codex · Claude Code · Pi Agent · Orca · Git · Jira · Notion · Basecamp · Linear"],
   ["SIGNAL PROCESSING & ML", "EMG · RMS · MAV · Time/Frequency Features · MLP · Binary Classification"],
 ];
 
@@ -151,7 +155,7 @@ export default function EnglishHome() {
             </figure>
             <div className="hero-profile-copy">
               <p className="hero-profile-kicker">PROFILE / ENGINEERING</p>
-              <p className="hero-summary">Backend engineer with nearly five years of experience, primarily in Java Spring Boot with hands-on PHP Laravel and Node.js, experienced in evolving large existing systems and building products from zero to one.</p>
+              <p className="hero-summary">Backend engineer with nearly five years of experience, primarily in Java Spring Boot with hands-on PHP Laravel and Node.js, and familiar with Docker and AWS/GCP cloud deployment. Experienced in evolving large existing systems and building products from zero to one; an M.S. research background built a rigorous habit of logical debugging and technical investigation.</p>
               <div className="hero-focus-list">
                 <div className="hero-focus"><span>0→1 Product Delivery</span><p>B2C commerce · English video learning · Third-party payment platform · Pharmaceutical CRM/SFA</p></div>
                 <div className="hero-focus"><span>High-traffic Platform & Team Lead</span><p>Led a four-person squad to ship notification rate limiting in two weeks: per-source Redis + Lua token buckets across six upstream sources peaking around 2,500 messages per second.</p></div>
